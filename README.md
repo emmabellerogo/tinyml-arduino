@@ -10,7 +10,6 @@ Team coursework at Grand Canyon University (CST-440) by Josh Nelson, Emma Rogove
 | [Keyword spotting](Project2) | Listens for spoken words: stop, left, right, three, cat, bird, plus silence and unknown | **92.13%** test accuracy, about 28 KB TFLite model |
 | [Unit circle](Project1) | Small network that predicts sin(x) and cos(x) | Mean absolute error 0.028 (sin) and 0.045 (cos) |
 
-**My part:** YOUR PART (one or two honest sentences)
 
 ## Project 4: Hand gesture recognition
 - **Data:** HaGRID hand-gesture annotations. A MediaPipe hand-landmark check runs before inference, so the model only sees frames that contain a hand.
